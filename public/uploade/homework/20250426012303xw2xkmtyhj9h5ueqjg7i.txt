@@ -1,0 +1,11 @@
+Default applications
+Java: Fix MS SystemUser Bug:                                   	End!
+Java: Remove old Installation:                                   	End!
+Java Runtime Environment 8 Update 251:               	End!
+Java Runtime Environment 8 Update 251 x64:        	End!
+Visual C++ 2005 Uninstall:                                         	End!
+Visual C++ 2005:                                                         	End!
+Visual C++ 2005 x64:                                                  	End!
+Visual C++ 2008 Uninstall:                                         	End!
+Visual C++ 2008:                                                         	End!
+Visual C++ 2008 x64:                                                  	End!
